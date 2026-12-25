@@ -15,13 +15,15 @@ Here are some of the areas I love diving into, though I’m always up for someth
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tools & Crafting
 
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **🎨 Design & Research** | Figma • Canva • Perplexity |
 | **🤖 AI & Development** | v0 (Vercel) • Claude • Zed AI • Cursor |
 | **🌐 Infrastructure** | Vercel • Cloudflare • GitHub |
+| **⚡ DIY & Tinkering** | Electronics • Hardware Repair • Creative Prototyping |
+
 
 ---
 
