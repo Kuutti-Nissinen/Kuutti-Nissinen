@@ -1,6 +1,6 @@
 # Hello, I'm Kuutti Nissinen 👋
 
-I am a passionate young builder from Finland interested in web design, software development, and leveraging AI tools. My focus lies in software architecture, visual design, and user logic—acting as the designer and building my projects with the help of AI.
+I’m a young builder from Finland, driven by a passion for creating useful things, exploring new territory, experimenting, and learning something new every single day. I dedicate my free time to building all kinds of projects—from software and digital tools to electronics and hands-on creations—and I always have something exciting in the works. Above all, I’m fascinated by emerging technologies, AI, and testing out bold, unconventional ideas just to see what happens, even without knowing if they’ll work. I’m endlessly curious, eager to learn, and deeply passionate about building. 🇫🇮
 
 ---
 
