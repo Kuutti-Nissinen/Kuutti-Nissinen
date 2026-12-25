@@ -35,6 +35,6 @@ I’m a young builder from Finland, driven by a passion for creating useful thin
 Always open to chatting about new ideas, collaborations, or cool tech—feel free to reach out!
 
 * 💻 **GitHub:** [Here](https://github.com/kuutti-nissinen)
-* 💼 **LinkedIn:** [Here](https://linkedin.com/kuutti-nissinen)
+* 💼 **LinkedIn:** [Here](https://www.linkedin.com/in/kuutti-nissinen)
 * 📸 **Instagram:** [@kuutti-nissinen](https://instagram.com/kuutti-nissinen)
 * 📧 **Email:** [nissinen.kuutti@gmail.com](mailto:nissinen.kuutti@gmail.com)
