@@ -27,7 +27,7 @@ Here are some of the areas I love diving into, though I’m always up for someth
 
 ---
 
-##🎯 What I'm Building
+## 🎯 What I'm Building
 
 Here’s a look at what I’ve been building recently—and what I'm still working on:
 
