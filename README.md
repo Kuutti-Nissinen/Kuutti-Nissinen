@@ -27,11 +27,11 @@ Here are some of the areas I love diving into, though I’m always up for someth
 
 ---
 
-## 🌟 Featured Projects
+## 🏗️ What I'm Building
 
-Here’s a look at what I’ve been building recently:
+Here’s a look at what I’ve been building recently—and what I'm still working on:
 
-* 🕵️ **[Bluffly](https://bluffly.live)** ([Code](https://github.com/kuutti-nissinen/bluffly)) – A fast-paced, single-device social deduction party game built with React and TypeScript, playable right in the browser.
+* 🕵️ **[Bluffly](https://bluffly.live)** ([Code](https://github.com)) – A fast-paced, single-device social deduction party game built with React and TypeScript, playable right in the browser.
 * ⚡ **DIY Electronics & Hardware Tinkering** – Various hands-on builds, PC repairs, and experimental hardware projects created from spare parts.
 
 ---
