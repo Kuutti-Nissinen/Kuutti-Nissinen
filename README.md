@@ -31,5 +31,3 @@ I’m a young builder from Finland, driven by a passion for creating useful thin
 ---
 
 ### 📬 Connect with Me
-
-- ✉️ **Email:** nissinen.kuutti@gmail.com
