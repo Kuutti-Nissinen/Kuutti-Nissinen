@@ -4,13 +4,14 @@ I’m a young builder from Finland, driven by a passion for creating useful thin
 
 ---
 
-## 🚀 Core Expertise
+## 🚀 What I Love Building
 
-* 🎨 **Product & Visual Design:** Planning everything from the underlying logic to how an application looks, feels, and works—including graphic and UI design.
-* 🤖 **AI-Driven Engineering & Research:** Leveraging AI for deep research, rapid problem-solving, and shipping clean code.
-* 🚀 **Building & Launching Practical Tools:** Turning raw ideas into live, useful web apps and tools designed for others to use.
-* ⚡ **Hardware & Physical Builds:** Experimenting with electronics and bringing hands-on physical ideas to life.
+Here are some of the areas I love diving into, though I’m always up for something completely new:
 
+* ⚡ **Hardware & Physical Builds:** Tinkering with electronics, testing out completely new ideas, and learning by building tangible things from scratch.
+* 🌐 **Web Apps & Useful Tools:** Building useful web tools and publishing my own projects online to help and delight others.
+* 🧩 **How Things Work & Flow:** Planning how an application works from the ground up—mapping out structure, features, and smooth user flows.
+* 🎨 **Visual & Graphic Design:** Designing clean, eye-catching user interfaces, layouts, and visual assets that make apps a joy to use.
 
 ---
 
