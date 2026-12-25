@@ -32,7 +32,7 @@ I’m a young builder from Finland, driven by a passion for creating useful thin
 
 ## 📬 Connect with Me
 
-Always open to chatting about new ideas, collaborations, or cool tech—feel free to reach out!
+Got a wild idea, a project in mind, or just want to talk tech? My inbox is always open!
 
 * 💻 **GitHub:** [Here](https://github.com/kuutti-nissinen)
 * 💼 **LinkedIn:** [Here](https://www.linkedin.com/in/kuutti-nissinen)
