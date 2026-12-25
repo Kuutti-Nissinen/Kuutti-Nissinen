@@ -4,12 +4,13 @@ I’m a young builder from Finland, driven by a passion for creating useful thin
 
 ---
 
-### 🚀 Core Expertise
+## 🚀 Core Expertise
 
-- **📐 Architecture & Logic:** Planning robust software structures and seamless user flows.
-- **🎨 Visual Design:** Crafting modern, functional, and highly polished user interfaces.
-- **🤖 AI-Driven Engineering:** Prompting advanced AI agents to ship clean code and debug fast.
-- **🌐 End-to-End Deployment:** Launching scalable, production-ready apps straight to the web.
+* 🎨 **Product & Visual Design:** Planning everything from the underlying logic to how an application looks, feels, and works—including graphic and UI design.
+* 🤖 **AI-Driven Engineering & Research:** Leveraging AI for deep research, rapid problem-solving, and shipping clean code.
+* 🚀 **Building & Launching Practical Tools:** Turning raw ideas into live, useful web apps and tools designed for others to use.
+* ⚡ **Hardware & Physical Builds:** Experimenting with electronics and bringing hands-on physical ideas to life.
+
 
 ---
 
