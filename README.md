@@ -27,10 +27,12 @@ Here are some of the areas I love diving into, though I’m always up for someth
 
 ---
 
-### 🌟 Featured Projects
+## 🌟 Featured Projects
 
-* **🚀 Project Name 1** – Short one-sentence description of what it does and the impact.
-* **🛠️ Project Name 2** – Short one-sentence description of what it does and the impact.
+Here’s a look at what I’ve been building recently:
+
+* 🕵️ **[Bluffly](https://bluffly.live)** ([Code](https://github.com/kuutti-nissinen/bluffly)) – A fast-paced, single-device social deduction party game built with React and TypeScript, playable right in the browser.
+* ⚡ **DIY Electronics & Hardware Tinkering** – Various hands-on builds, PC repairs, and experimental hardware projects created from spare parts.
 
 ---
 
